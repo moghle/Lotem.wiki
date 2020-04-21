@@ -5,7 +5,8 @@ Welcome to the Official Lotem app wiki!
 
 * Lotem - A Gender Counter-terrorism Unit - unites feminist women across the country who are interested in feminist activism against sexual and gender violence.
 * Lotem's primary goal is to be an effective feminist organizing platform for non-violent direct actions (NVDA), with the aim of raising issues of sexual violence, gender violence and the inclusion of women on the agenda, to attract media and public attention, and to channel public pressure on elected officials and decision-making positions. Their actions are based on freedom of expression and artistic representations in the public sphere. Their secondary purpose is to make radical feminist activism accessible to all people while sharing knowledge and creating an activist community.
-**follow us: https://www.facebook.com/womenlivesmatterIL/**
+
+**Follow us: https://www.facebook.com/womenlivesmatterIL/**
 
 
 # **About the project**
