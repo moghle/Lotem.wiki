@@ -4,4 +4,4 @@
 * **Raya Tharf email: raya.tharf@gmail.com**
 * **Amani Nashef- https://github.com/amaniiina**
 * **Jameel Silwade- https://github.com/JameelSi**
-* **Diya Bakri- https://github.com/diyabakri
+* **Diya Bakri- https://github.com/diyabakri**
