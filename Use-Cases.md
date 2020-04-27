@@ -1,7 +1,7 @@
 <img src = "https://i.ibb.co/kHHkcXn/Screenshot-112.png" />
 
 
-**## 1- Name: Register or login**
+1- Name: Register or login
 
 *Brief description: this use case helps in signing up or signing in.
 
