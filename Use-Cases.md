@@ -1,7 +1,7 @@
 <img src = "https://i.ibb.co/kHHkcXn/Screenshot-112.png" />
 
 
-1- Name: Register or login
+**1- Name: Register or login**
 
 *Brief description: this use case helps in signing up or signing in.
 
@@ -33,7 +33,7 @@ If ‘register’ was selected, the user will have a new verified account and ad
 
 ---------------------------------------------------------------------------------------------------------------------
 
-2- Name: Create a group
+**2- Name: Create a group**
 
 
 *Brief description: the user can create a new group, or delete it. 
@@ -65,7 +65,7 @@ If no title is inserted in the field, an error message pops “A title should be
 
 ---------------------------------------------------------------------------------------------------------------------
 
-3- Name: create an event
+**3- Name: create an event**
 
 *Brief description: An event can be created via the calendar .It has two types (local and national events).
 
