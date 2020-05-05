@@ -58,8 +58,11 @@ In case there is any error in filling the information, a pop message appears tel
 ---------------------------------------------------------------------------------------------------------------------
 
 **# 3- Name: Create a group**
+
 *Brief description:  add set of users to new group.
+
 *Actors: users, DB
+
 *Preconditions: an active user with privileges.
 
 *Basic flow: 
