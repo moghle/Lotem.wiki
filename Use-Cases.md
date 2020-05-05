@@ -1,7 +1,7 @@
 <img src = "https://i.ibb.co/VxxgCgn/Use-Case-Diagram1.jpg" />
 
 
-1- Name: Register
+**# 1- Name: Register**
 *Brief description: signing up (new user).
 
 *Actors: client and DB.
