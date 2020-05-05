@@ -16,16 +16,19 @@ A valid phone number or email, and a password.
 3. Filling the needed information in the text fields.
 4. Verification code is sent to the user (SMS).
 5. The user put the verification code.
+
 *Alternate flows:
 Same steps as before the changes will be in step number: 2, 4.
 2. User choose to register via phone number.
 4. Verification code is sent to the user (email).
+
 *Exception flow: 
 In case there is any error in filling the information, a pop message appears telling the user the error.
 
 *Post-conditions: new user is existed.
+
 ---------------------------------------------------------------------------------------------------------------------
-1- Name: Login
+**# 2- Name: Login**
 
 *Brief description: signing in.
 
@@ -54,7 +57,7 @@ In case there is any error in filling the information, a pop message appears tel
 
 ---------------------------------------------------------------------------------------------------------------------
 
-2- Name: Create a group
+**# 3- Name: Create a group**
 *Brief description:  add set of users to new group.
 *Actors: users, DB
 *Preconditions: an active user with privileges.
@@ -71,8 +74,9 @@ If less than two members were added, an error message pops asking to add one mor
 If no title is inserted in the field, an error message pops “A title should be written”.
 
 *Post-conditions: a group is created and added to the right place (in the section of GROUPS).
+
 ---------------------------------------------------------------------------------------------------------------------
-3- Name: create an event
+**# 4- Name: create an event**
 
 *Brief description: An event can be created via the calendar. It has two types (local and national events).
 
