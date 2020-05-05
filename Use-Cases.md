@@ -12,14 +12,21 @@ A valid phone number or email, and a password.
 
 *Basic flow:
 1. User choose the register button.
+
 2. User choose to register via phone number.
+
 3. Filling the needed information in the text fields.
+
 4. Verification code is sent to the user (SMS).
+
 5. The user put the verification code.
+
 
 *Alternate flows:
 Same steps as before the changes will be in step number: 2, 4.
+
 2. User choose to register via phone number.
+
 4. Verification code is sent to the user (email).
 
 *Exception flow: 
