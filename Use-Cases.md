@@ -46,7 +46,7 @@ Already existing account.
 
 *Basic flow:
 
-1. User choose the log in button.
+1.User choose the log in button.
 
 2.Filling the username and password fields.
 
@@ -56,7 +56,7 @@ Already existing account.
 
 Alternative flow:
 
-1. User choose the log in button.
+1.User choose the log in button.
 
 2.clicks on “I forget my password”.
 
