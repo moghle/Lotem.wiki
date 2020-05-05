@@ -2,6 +2,7 @@
 
 
 **# 1- Name: Register**
+
 *Brief description: signing up (new user).
 
 *Actors: client and DB.
