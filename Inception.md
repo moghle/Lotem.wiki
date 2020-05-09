@@ -1,5 +1,7 @@
 <!--- <img src = "https://cdn.dribbble.com/users/75303/screenshots/6062924/404page.gif" /> --->
 
+# Risk Management
+
 | Num | Risk | Area of Impact | Description | Impact | Probability | Risk Code | Mitigation/ Prevention Plan|
 |-----|------|----------------| ------------|--------|-------------|-----------|----------------------------|
 | 1 | The client’s requirements are unclear or unspecific or keep changing |Development |The client’s description of the requirements isn’t specific enough so they might not get the right product, and changes might cause delays in timeline.| VH | 90% | ![#cb2431](https://placehold.it/15/cb2431/000000?text=+) | Talk to the client often and make sure requirements are clear enough
