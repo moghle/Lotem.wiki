@@ -14,4 +14,4 @@
 
 # 3. Class Diagram
 
-<img src="https://imgur.com/DKbUUBY.jpg"/>
+<img src="https://i.imgur.com/8bI7FzF.jpg"/>
