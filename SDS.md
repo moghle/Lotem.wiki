@@ -8,10 +8,10 @@
 
 # 2. Deployment Diagram
 
-<img src="https://i.imgur.com/M3EwsfN.jpg"/>
+<img src="https://i.ibb.co/rpHzNfX/Deployment-Diagram-final.jpg"/>
 
 ***
 
 # 3. Class Diagram
 
-<img src="https://i.imgur.com/8bI7FzF.jpg"/>
+<img src="https://i.ibb.co/0hWyHGR/class-diagram-final.jpg"/>
