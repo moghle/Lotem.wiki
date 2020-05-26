@@ -46,25 +46,25 @@ Already existing account.
 
 *Basic flow:
 
-1.User choose the log in button.
+1. User choose the log in button.
 
-2.Filling the username and password fields.
+2. Filling the username and password fields.
 
-3.checking if the user existed in the database.
+3. checking if the user existed in the database.
 
-4.Main screen appears.
+4. Main screen appears.
 
 Alternative flow:
 
-1.User choose the log in button.
+1. User choose the log in button.
 
-2.clicks on “I forget my password”.
+2. clicks on “I forget my password”.
 
-3.filling his username.
+3. filling his username.
 
-4.the app check how the user signed up (via email or phone number).
+4. the app check how the user signed up (via email or phone number).
 
-3.the app send an email or SMS to the user to restore his password.
+3. the app send an email or SMS to the user to restore his password.
 
 *Exception flow: 
 In case there is any error in filling the information, a pop message appears telling the user the error (wrong username/password).
@@ -83,11 +83,11 @@ In case there is any error in filling the information, a pop message appears tel
 
 *Basic flow:
  
-1.user click on “Create a new group” button.
+1. user click on “Create a new group” button.
 
-2.filling the needed text fields (name of group, a brief description of the group).
+2. filling the needed text fields (name of group, a brief description of the group).
 
-3.select participants from the user list.
+3. select participants from the user list.
 
 *Alternate flows: The brief description field of the group can be empty.
 
@@ -108,15 +108,15 @@ If no title is inserted in the field, an error message pops “A title should be
 
 *Basic flow: 
 
-1.navigate to the calendar page. 
+1. navigate to the calendar page. 
 
-2.click on a date from the calendar.
+2. click on a date from the calendar.
 
-3.user clicks on the “create an event” button.
+3. user clicks on the “create an event” button.
 
-4.choosing between national or a local event.
+4. choosing between national or a local event.
 
-5.filling the required fields (a name for the event, a brief description, setting (time and location).
+5. filling the required fields (a name for the event, a brief description, setting (time and location).
 
 *Exception flow: ~in case there is already an event with the same ID; name, place, date.
  Pop message appears “This event is already created”.
