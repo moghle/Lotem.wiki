@@ -8,7 +8,7 @@
 
 # 2. Deployment Diagram
 
-<img src="https://i.ibb.co/rpHzNfX/Deployment-Diagram-final.jpg"/>
+<img src="https://i.ibb.co/WKdJQJB/Deployment-Diagram-after-no3a-comments.jpg"/>
 
 ***
 
