@@ -1,6 +1,6 @@
 # **Welcome to the Official Lotem app wiki!**
 
-<img src="https://scontent.fsdv3-1.fna.fbcdn.net/v/t1.0-9/87483701_2620916421528528_5154926087754481664_o.jpg?_nc_cat=108&_nc_sid=09cbfe&_nc_ohc=lFd3MeGmIh8AX9cBAQQ&_nc_ht=scontent.fsdv3-1.fna&oh=e90151a88b339a1704ad2fa17da79c2b&oe=5EF076D6" />
+<img src="https://i.ibb.co/xHkLXwg/LOTIM-LOGO.jpg" />
 
 # **About the organisation**
 
